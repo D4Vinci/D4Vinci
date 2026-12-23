@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Karim shoair&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 119852, Total Commits  (last year) : 900, Total PRs: 75, Total Issues: 29, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 119946, Total Commits  (last year) : 900, Total PRs: 75, Total Issues: 29, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 35.28893907992569;
+        stroke-dashoffset: 35.28887759689175;
       }
     }
   
