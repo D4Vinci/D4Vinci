@@ -36,9 +36,8 @@
 
 I'm a Software Developer with a Bachelor's degree in CS and 10+ years of experience. I am a Computer Science and Information Security enthusiast. I love investigating how things work in depth, building things, breaking things, and building things that break things.
 
-I'm a top 3% freelancer on Upwork (Top-rated Plus), and I'm the author of several Open-Source projects, which you can find here. Most are hacking-related tools/frameworks, but over the last couple of years, I have become more interested in Computer Science, specifically Web Scraping. You will still find me working on projects across many different fields.
+I'm in the top 3% of freelancers on Upwork (Top-rated Plus), and I'm the author of several well-known open-source projects, which you can find here. Most are hacking-related tools/frameworks, but over the last couple of years, I've focused more on web scraping and data extraction. You will still find me working on projects across many different fields.
 
 In my free time, I enjoy gaming, cinematography, and reading novels.
-
 
 > None of my projects are affiliated with or linked to any crypto, tokens, or any form of digital coins. Be careful of scammers!
